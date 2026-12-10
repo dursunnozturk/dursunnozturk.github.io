@@ -6,8 +6,8 @@
   "rewarded_enabled": true,
   "interstitial_chance": 0.5,
   "games_between_checks": 2,
-  "min_seconds_between_ads": 180,
-  "free_games_before_first_ad": 3}
+  "min_seconds_between_ads": 300,
+  "free_games_before_first_ad": 6}
 
 
 
